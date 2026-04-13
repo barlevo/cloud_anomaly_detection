@@ -1,0 +1,26 @@
+Principal,Date,Events,Confidence (%),Primary Tactic,Tactic ID,All Tactics,Key Signals
+arn:aws:iam::811596193553:user/backup,2020-06-10,2006,100.0,Credential Access,TA0006,"Credential Access, Discovery, Persistence",discovery-rate=22.1%; error-rate=70.4%; off-hours=98.2%; cross-service(n=149); multi-ip(n=9)
+arn:aws:iam::811596193553:user/Level6,2020-09-21,3882,96.3,Execution / Other,TA0002,Execution / Other,off-hours=98.2%; cross-service(n=116); multi-ip(n=11)
+arn:aws:iam::811596193553:user/Level6,2019-03-07,3004,93.0,Credential Access,TA0006,Credential Access,credential-apis=75.6%; error-rate=86.0%; off-hours=99.5%; cross-service(n=89); multi-ip(n=6)
+arn:aws:sts::811596193553:assumed-role/flaws/i-aa2d3b42e5c6e801a,2020-06-11,4197,91.7,Credential Access,TA0006,Credential Access,error-rate=99.7%; off-hours=100.0%; cross-service(n=105)
+arn:aws:iam::811596193553:root,2020-10-06,121,90.4,Privilege Escalation,TA0004,"Privilege Escalation, Discovery, Persistence",iam-mutations=7.4%; discovery-rate=17.4%; off-hours=100.0%; root-account
+arn:aws:iam::811596193553:user/backup,2020-02-25,1233,88.7,Credential Access,TA0006,"Credential Access, Discovery",discovery-rate=43.2%; error-rate=53.9%; cross-service(n=102); multi-ip(n=22)
+arn:aws:sts::811596193553:assumed-role/flaws/i-aa2d3b42e5c6e801a,2020-01-06,717,88.1,Credential Access,TA0006,Credential Access,error-rate=99.9%; off-hours=99.6%; cross-service(n=101)
+arn:aws:iam::811596193553:user/backup,2020-10-06,1770,87.4,Credential Access,TA0006,"Credential Access, Discovery",discovery-rate=16.9%; error-rate=78.4%; cross-service(n=107); multi-ip(n=9)
+arn:aws:iam::811596193553:user/backup,2018-10-29,2749,87.1,Credential Access,TA0006,Credential Access,credential-apis=88.0%; error-rate=88.4%; off-hours=95.3%; multi-ip(n=32)
+arn:aws:iam::811596193553:root,2017-05-16,58,86.9,Privilege Escalation,TA0004,"Privilege Escalation, Credential Access, Discovery, Persistence",iam-mutations=8.6%; credential-apis=3.4%; discovery-rate=55.2%; off-hours=100.0%; root-account
+arn:aws:iam::811596193553:user/backup,2020-07-05,1576,86.4,Credential Access,TA0006,Credential Access,error-rate=85.2%; cross-service(n=106); multi-ip(n=10)
+arn:aws:sts::811596193553:assumed-role/flaws/i-aa2d3b42e5c6e801a,2020-06-10,1498,85.7,Credential Access,TA0006,Credential Access,error-rate=99.6%; off-hours=100.0%; cross-service(n=105)
+arn:aws:iam::811596193553:user/backup,2020-03-08,1353,85.6,Credential Access,TA0006,"Credential Access, Discovery",discovery-rate=50.0%; error-rate=47.6%; cross-service(n=100); multi-ip(n=12)
+arn:aws:sts::811596193553:assumed-role/flaws/i-aa2d3b42e5c6e801a,2020-07-09,1497,84.8,Credential Access,TA0006,Credential Access,error-rate=99.7%; cross-service(n=106)
+arn:aws:sts::811596193553:assumed-role/flaws/i-aa2d3b42e5c6e801a,2020-05-24,2219,84.7,Credential Access,TA0006,Credential Access,error-rate=99.5%; cross-service(n=105)
+arn:aws:iam::811596193553:user/backup,2020-03-22,857,84.5,Credential Access,TA0006,"Credential Access, Discovery",discovery-rate=18.7%; error-rate=76.4%; off-hours=96.0%; cross-service(n=103); multi-ip(n=11)
+arn:aws:iam::811596193553:user/Level6,2020-10-06,827,84.4,Execution / Other,TA0002,Execution / Other,cross-service(n=104)
+arn:aws:sts::811596193553:assumed-role/aws:ec2-instance/i-aa2d3b42e5c6e801a,2020-06-10,751,83.8,Credential Access,TA0006,Credential Access,error-rate=99.7%; off-hours=100.0%; cross-service(n=104)
+arn:aws:iam::811596193553:root,2017-05-26,139,83.6,Privilege Escalation,TA0004,"Privilege Escalation, Discovery, Persistence",iam-mutations=7.2%; discovery-rate=40.3%; root-account
+arn:aws:sts::811596193553:assumed-role/aws:ec2-instance/i-aa2d3b42e5c6e801a,2020-10-06,1121,83.6,Credential Access,TA0006,Credential Access,error-rate=99.3%; cross-service(n=113)
+arn:aws:sts::811596193553:assumed-role/flaws/i-aa2d3b42e5c6e801a,2020-02-25,1547,83.3,Credential Access,TA0006,Credential Access,error-rate=99.7%; cross-service(n=102)
+arn:aws:iam::811596193553:user/Level6,2020-07-09,1837,82.7,Credential Access,TA0006,"Credential Access, Persistence",error-rate=42.7%; cross-service(n=106)
+arn:aws:iam::811596193553:user/backup,2020-02-14,739,82.4,Credential Access,TA0006,Credential Access,error-rate=87.1%; off-hours=99.2%; cross-service(n=102)
+arn:aws:iam::811596193553:root,2017-02-19,1670,82.1,Persistence,TA0003,Persistence,off-hours=89.8%; cross-service(n=11); root-account
+arn:aws:sts::811596193553:assumed-role/flaws/i-aa2d3b42e5c6e801a,2020-04-18,746,82.0,Credential Access,TA0006,Credential Access,error-rate=99.6%; cross-service(n=103)
